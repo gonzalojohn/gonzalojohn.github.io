@@ -1,0 +1,32 @@
+main {
+  margin-inline: max(0px,50% - 800px/2);   /* max-width: 45rem; margin: 0 auto; */
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-gap: 4px;
+}
+
+.one, .two, .three, .four,
+.five, .six, .seven, .eight,
+.nine, .ten, .eleven, .twelve { grid-column-end: span 12; }
+
+.merge-two { grid-row-end: span 2 }
+.merge-three { grid-row-end: span 3 }
+.merge-four { grid-row-end: span 4 }
+.merge-five { grid-row-end: span 5 }
+.merge-six { grid-row-end: span 6 }
+
+section, div { background:var(--color); padding: var(--gap);  }
+
+@media only screen and (min-width: 720px) { /*481*/
+  .one { grid-column-end: span 1 }
+  .two { grid-column-end: span 2 }
+  .three { grid-column-end: span 3 }
+  .four { grid-column-end: span 4 }
+  .five { grid-column-end: span 5 }
+  .six { grid-column-end: span 6 }
+  .seven { grid-column-end: span 7 }
+  .eight { grid-column-end: span 8 }
+  .nine { grid-column-end: span 9 }
+  .ten { grid-column-end: span 10 }
+  .eleven { grid-column-end: span 11 }
+}
